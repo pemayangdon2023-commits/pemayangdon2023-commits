@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Book Library - About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">My Book Library</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>About</h1>
+        <p>Learn more about My Book Library</p>
+    </header>
+
+    <p style="text-align:center; padding:50px;">This is the About Page. Add information about your site here.</p>
+
+    <footer>
+        <p>© 2025 My Book Library. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Book Library</title>
+
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">My Book Library</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Books</a></li>
+            <li><a href="#">Reviews</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>My Book Library</h1>
+        <p>Explore reviews, ratings, and links to your favorite books</p>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input type="text" id="searchBox" placeholder="Search for a book..." onkeyup="searchBooks()">
+    </div>
+
+    <!-- Book Grid -->
+    <div class="book-grid" id="bookGrid">
+
+        <!-- Book 1 -->
+        <div class="book-card">
+            <img src="https://www.amazon.com/Wake-Watersong-Novel-Amanda-Hocking/dp/1250008123" alt="WAKE">
+            <h2>WAKE</h2>
+            <p><strong>Author:</strong> Amanda Hocking</p>
+            <p>an achingly beautiful new series by celebrated author Amanda Hocking―and lose yourself to the Watersong.</p>
+            <p class="rating">⭐⭐⭐⭐☆ (4/5)</p>
+    
+        </div>
+
+        <!-- Book 2 -->
+        <div class="book-card">
+            <img src="https://m.media-amazon.com/images/I/71g2ednj0JL.jpg" alt="Atomic Habits">
+            <h2>Atomic Habits</h2>
+            <p><strong>Author:</strong> James Clear</p>
+            <p>A practical guide on building good habits and breaking bad ones.</p>
+            <p class="rating">⭐⭐⭐⭐⭐ (5/5)</p>
+            <a class="buy-link" href="#" target="_blank">Buy / Read More</a>
+        </div>
+
+        <!-- Book 3 -->
+        <div class="book-card">
+            <img src="https://m.media-amazon.com/images/I/81iqZ2HHD-L.jpg" alt="Harry Potter">
+            <h2>Harry Potter & The Sorcerer's Stone</h2>
+            <p><strong>Author:</strong> J.K. Rowling</p>
+            <p>A young wizard discovers his magical heritage at Hogwarts.</p>
+            <p class="rating">⭐⭐⭐⭐⭐ (5/5)</p>
+            <a class="buy-link" href="#" target="_blank">Buy / Read More</a>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 My Book Library. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
